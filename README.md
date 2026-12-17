@@ -1,35 +1,54 @@
-# Mohamed Emad
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/giza-mobile.png">
+  <source media="(max-width: 600px)" srcset="./assets/giza-mobile.gif">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/giza.png">
+  <img src="./assets/giza.gif" alt="Mohamed Emad, software engineer in Giza, Egypt" width="100%">
+</picture>
 
-I’m a software engineer in Giza, Egypt. I handle hosting, DNS, email migrations and application support at MotorsportsHub.
+<p align="center">
+  I handle hosting, DNS, email migrations and application support at <strong>MotorsportsHub</strong>.<br>
+  I’m open to <strong>technical support, cloud operations and junior DevOps</strong> roles.
+</p>
 
-I’m open to **technical support, cloud operations and junior DevOps** roles.
+<p align="center">
+  <a href="https://evelx.com/resume.pdf"><img src="./assets/cv.svg" alt="View CV (PDF)" width="116" height="38"></a>&nbsp;<a href="https://evelx.com/"><img src="./assets/portfolio.svg" alt="Portfolio" width="116" height="38"></a>
+  <a href="https://www.linkedin.com/in/mohamedemadeldin5x/"><img src="./assets/linkedin.svg" alt="LinkedIn" width="116" height="38"></a>&nbsp;<a href="https://evelx.com/contact"><img src="./assets/contact.svg" alt="Contact me" width="116" height="38"></a>
+</p>
 
-[CV (PDF)](https://evelx.com/resume.pdf) · [Portfolio](https://evelx.com/) · [LinkedIn](https://www.linkedin.com/in/mohamedemadeldin5x/) · [Contact me](https://evelx.com/contact)
+## <img src="./assets/projects.svg" alt="" width="24" height="24" align="absmiddle"> Selected projects
 
-## Selected projects
+### <img src="./assets/router.svg" alt="" width="26" height="26" align="absmiddle"> [MikroTik HotSpot lab](https://github.com/MohamedEmad-1/mikrotik-hotspot-lab)
 
-### [MikroTik HotSpot lab](https://github.com/MohamedEmad-1/mikrotik-hotspot-lab)
+In my RouterOS 7 lab, a phone and laptop signed in as `demo02` share **2&nbsp;Mbps** for downloads. Local file transfers stay outside that limit.
 
-In my RouterOS 7 lab, a phone and a laptop signed in as `demo02` share **2 Mbps** for internet downloads. Local file transfers stay outside that limit.
+[RADIUS walkthrough](https://github.com/MohamedEmad-1/mikrotik-hotspot-lab#follow-one-login) · [Offline tests](https://github.com/MohamedEmad-1/mikrotik-hotspot-lab#try-it-without-a-router)
 
-[Follow one login through RADIUS](https://github.com/MohamedEmad-1/mikrotik-hotspot-lab#follow-one-login) · [Run the tests without a router](https://github.com/MohamedEmad-1/mikrotik-hotspot-lab#try-it-without-a-router)
+### <img src="./assets/blog.svg" alt="" width="26" height="26" align="absmiddle"> [Evelx Blog](https://github.com/MohamedEmad-1/LordBlog)
 
-### [Evelx Blog](https://github.com/MohamedEmad-1/LordBlog)
+I use Cloudflare Workers to serve an Astro blog under `/blog/` alongside my Next.js portfolio. GitHub Actions builds the site and checks links on pull requests.
 
-I used Cloudflare Workers to serve [my Astro blog](https://evelx.com/blog/) under `/blog/` alongside my Next.js portfolio. [GitHub Actions](https://github.com/MohamedEmad-1/LordBlog/blob/main/.github/workflows/ci.yml) builds the site and checks generated links on pull requests.
+[Read the blog](https://evelx.com/blog/) · [Build workflow](https://github.com/MohamedEmad-1/LordBlog/blob/main/.github/workflows/ci.yml)
 
-### [Cloudflare AI Proxy Worker](https://github.com/MohamedEmad-1/Cloudflare-AI-Proxy-Worker)
+### <img src="./assets/cloud.svg" alt="" width="26" height="26" align="absmiddle"> [Cloudflare AI Proxy](https://github.com/MohamedEmad-1/Cloudflare-AI-Proxy-Worker)
 
-I built an OpenAI-compatible proxy so backend clients can use Gemini without storing provider keys. If every key in a pool hits its rate limit, [the Worker returns a retry time](https://github.com/MohamedEmad-1/Cloudflare-AI-Proxy-Worker/blob/169f4bcff9a9f61fbe26919f3975e56b1a22aca2/src/index.js#L418-L425).
+I built an OpenAI-compatible proxy so backend clients can use Gemini without storing provider keys. When a whole pool hits its rate limit, the Worker tells clients when to retry.
 
-## My work at MotorsportsHub
+[Architecture](https://github.com/MohamedEmad-1/Cloudflare-AI-Proxy-Worker#architecture-overview) · [Retry logic](https://github.com/MohamedEmad-1/Cloudflare-AI-Proxy-Worker/blob/169f4bcff9a9f61fbe26919f3975e56b1a22aca2/src/index.js#L418-L425)
 
-- After I [moved our live WordPress site](https://evelx.com/showcase/motorsports-hub), switched DNS and tuned performance, reported load time fell from **28 seconds to 7–9 seconds**.
-- I migrated **20+ mailboxes** from Microsoft to Google Workspace and configured MX, SPF and DKIM. Email costs fell **30%**.
-- During **two ERP rollouts**, I worked with vendors on staff requirements, set permissions and helped users resolve issues after launch.
-- I used Apps Script to [connect Google Sheets to WhatsApp](https://evelx.com/showcase/motorsportshub-sales-automation). The sales team sent **300 messages in six hours**, compared with 40–50 on a typical day before the change.
+## <img src="./assets/impact.svg" alt="" width="24" height="24" align="absmiddle"> MotorsportsHub
 
-## Troubleshooting notes
+I [moved our live WordPress site](https://evelx.com/showcase/motorsports-hub) to company-managed hosting, switched DNS and tuned performance.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/load-time-mobile.svg">
+  <img src="./assets/load-time.svg" width="100%" alt="Reported page load time fell from 28 seconds before the migration to 7–9 seconds after the migration and performance work.">
+</picture>
+
+- **Email migration** · I moved 20+ mailboxes from Microsoft to Google Workspace and configured MX, SPF and DKIM. Email costs fell **30%**.
+- **ERP support** · During two rollouts, I worked with vendors on staff requirements, set permissions and helped users after launch.
+- **[Sales automation](https://evelx.com/showcase/motorsportshub-sales-automation)** · I connected Google Sheets to WhatsApp with Apps Script. The team sent **300 messages in six hours**, compared with 40–50 on a typical day before the change.
+
+## <img src="./assets/notes.svg" alt="" width="24" height="24" align="absmiddle"> Troubleshooting
 
 - [Who returned the 429? Comparing Cloudflare and hosting logs](https://evelx.com/blog/posts/tracing-an-intermittent-429/)
 - [The form saved the message. Why didn’t the email arrive?](https://evelx.com/blog/posts/contact-form-saved-but-no-email/)
