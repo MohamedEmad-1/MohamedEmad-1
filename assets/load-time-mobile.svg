@@ -3,25 +3,27 @@
   <desc id="description">Before migration the reported load time was 28 seconds. After migration and performance work it was 7 to 9 seconds. The striped portion marks the range from 7 to 9 seconds.</desc>
   <defs>
     <pattern id="range" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
-      <rect width="10" height="10" fill="#307573"/>
-      <rect width="5" height="10" fill="#6ce6ce"/>
+      <rect width="10" height="10" fill="#644122"/>
+      <rect width="5" height="10" fill="#eea83e"/>
     </pattern>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eea83e"/><stop offset="1" stop-color="#ffe3a4"/></linearGradient>
   </defs>
-  <rect width="640" height="222" rx="20" fill="#121c38"/>
+  <rect width="640" height="222" rx="14" fill="#080100"/>
+  <rect x="1" y="1" width="638" height="220" rx="13" fill="none" stroke="#644122" stroke-width="2"/>
   <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="32">
-    <g transform="translate(16 20) scale(1.5)"><g fill="none" stroke="#ffbf91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="14" r="8"/><path d="M10 2h4m-2 0v4m5.6 2.4 2.1-2.1M12 10v4l3 1.5"/></g></g>
-    <text x="66" y="50" fill="#f2f5ff" font-weight="650">Reported page load time</text>
-    <g fill="#d9e1ff" font-weight="500">
+    <g transform="translate(16 20) scale(1.5)"><g fill="none" stroke="#eea83e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="14" r="8"/><path d="M10 2h4m-2 0v4m5.6 2.4 2.1-2.1M12 10v4l3 1.5"/></g></g>
+    <text x="66" y="50" fill="#fff1d3" font-weight="600">Reported page load time</text>
+    <g fill="#e2c6a0" font-weight="500">
       <text x="21" y="115">Before</text>
       <text x="21" y="181">After</text>
     </g>
-    <rect x="142" y="83" width="364" height="42" rx="6" fill="#a9acf9"/>
-    <rect x="142" y="149" width="364" height="42" rx="6" fill="#283458"/>
-    <path d="M148 149H233V191H148Q142 191 142 185V155Q142 149 148 149Z" fill="#6ce6ce"/>
+    <rect x="142" y="83" width="364" height="42" rx="6" fill="#986943"/>
+    <rect x="142" y="149" width="364" height="42" rx="6" fill="#2c1b10"/>
+    <path d="M148 149H233V191H148Q142 191 142 185V155Q142 149 148 149Z" fill="url(#gold)"/>
     <path d="M233 149H253Q259 149 259 155V185Q259 191 253 191H233Z" fill="url(#range)"/>
     <g font-size="35" font-weight="700" text-anchor="end">
-      <text x="617" y="116" fill="#cbceff">28 s</text>
-      <text x="617" y="182" fill="#81eed7">7–9 s</text>
+      <text x="617" y="116" fill="#e2c6a0">28 s</text>
+      <text x="617" y="182" fill="#eea83e">7–9 s</text>
     </g>
   </g>
 </svg>
