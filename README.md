@@ -1,27 +1,40 @@
 # Mohamed Emad
 
-**I build software and keep live systems running.**
+I’m a software engineer in Giza, Egypt. I handle hosting, DNS, email migrations and application support at MotorsportsHub.
 
-I’m a software engineer in Giza, Egypt. At MotorsportsHub, I’ve moved a live website, managed company email and helped colleagues through two ERP rollouts. I like tracing a problem from what someone sees on screen to the system behind it.
+I’m open to **technical support, cloud operations and junior DevOps** roles.
 
-I’m looking for **technical support, cloud operations or junior DevOps** roles. I also take on freelance website migrations, WooCommerce fixes and workflow automation through [Evelx](https://evelx.com).
+[CV (PDF)](https://evelx.com/resume.pdf) · [Portfolio](https://evelx.com/) · [LinkedIn](https://www.linkedin.com/in/mohamedemadeldin5x/) · [Contact me](https://evelx.com/contact)
 
-[Portfolio](https://evelx.com) · [CV (PDF)](https://evelx.com/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/mohamedemadeldin5x/) · [Contact me](https://evelx.com/contact)
+## Selected projects
 
-## Code you can explore
+### [MikroTik HotSpot lab](https://github.com/MohamedEmad-1/mikrotik-hotspot-lab)
 
-- **[Evelx Blog](https://github.com/MohamedEmad-1/LordBlog)** — I used Cloudflare Workers to route [evelx.com/blog](https://evelx.com/blog) separately from my Next.js portfolio. For the container build, [Astro generates the static files and Nginx serves them](https://github.com/MohamedEmad-1/LordBlog/blob/main/Dockerfile).
-- **[Cloudflare AI Proxy Worker](https://github.com/MohamedEmad-1/Cloudflare-AI-Proxy-Worker)** — I built an OpenAI-compatible proxy that routes requests through Cloudflare AI Gateway. The Worker handles provider selection so the client can use one API.
+In my RouterOS 7 lab, a phone and a laptop signed in as `demo02` share **2 Mbps** for internet downloads. Local file transfers stay outside that limit.
 
-## What I worked on at MotorsportsHub
+[Follow one login through RADIUS](https://github.com/MohamedEmad-1/mikrotik-hotspot-lab#follow-one-login) · [Run the tests without a router](https://github.com/MohamedEmad-1/mikrotik-hotspot-lab#try-it-without-a-router)
 
-| System | What changed |
-| --- | --- |
-| [Website and DNS](https://evelx.com/showcase/motorsports-hub) | I moved the live WordPress site to a company-managed Hostinger account and switched DNS. After the move and cleanup, reported load time fell from **28 seconds to 7–9 seconds**. |
-| Business email | I migrated **20+ mailboxes** from Microsoft to Google Workspace, handled backups and restores, and configured MX, SPF and DKIM. Email costs fell **30%**. |
-| ERP support | During **two vendor-led rollouts**, I explained staff requirements to the vendors, configured permissions and helped users resolve issues after launch. |
-| [Sales automation](https://evelx.com/showcase/motorsportshub-sales-automation) | I used Apps Script so staff could start a WhatsApp conversation from a Google Sheets row. The team sent **300 messages in one six-hour period**, compared with 40–50 over a typical day before the change. |
+### [Evelx Blog](https://github.com/MohamedEmad-1/LordBlog)
 
-## Where I’m headed
+I used Cloudflare Workers to serve [my Astro blog](https://evelx.com/blog/) under `/blog/` alongside my Next.js portfolio. [GitHub Actions](https://github.com/MohamedEmad-1/LordBlog/blob/main/.github/workflows/ci.yml) builds the site and checks generated links on pull requests.
 
-I’m working toward platform engineering. I’m especially interested in how teams spot a bad release, get the previous version running again and check that users can get back to work.
+### [Cloudflare AI Proxy Worker](https://github.com/MohamedEmad-1/Cloudflare-AI-Proxy-Worker)
+
+I built an OpenAI-compatible proxy so backend clients can use Gemini without storing provider keys. If every key in a pool hits its rate limit, [the Worker returns a retry time](https://github.com/MohamedEmad-1/Cloudflare-AI-Proxy-Worker/blob/169f4bcff9a9f61fbe26919f3975e56b1a22aca2/src/index.js#L418-L425).
+
+## My work at MotorsportsHub
+
+- After I [moved our live WordPress site](https://evelx.com/showcase/motorsports-hub), switched DNS and tuned performance, reported load time fell from **28 seconds to 7–9 seconds**.
+- I migrated **20+ mailboxes** from Microsoft to Google Workspace and configured MX, SPF and DKIM. Email costs fell **30%**.
+- During **two ERP rollouts**, I worked with vendors on staff requirements, set permissions and helped users resolve issues after launch.
+- I used Apps Script to [connect Google Sheets to WhatsApp](https://evelx.com/showcase/motorsportshub-sales-automation). The sales team sent **300 messages in six hours**, compared with 40–50 on a typical day before the change.
+
+## Troubleshooting notes
+
+- [Who returned the 429? Comparing Cloudflare and hosting logs](https://evelx.com/blog/posts/tracing-an-intermittent-429/)
+- [The form saved the message. Why didn’t the email arrive?](https://evelx.com/blog/posts/contact-form-saved-but-no-email/)
+- [The blog loaded. Why did the next link drop `/blog/`?](https://evelx.com/blog/posts/when-a-blog-link-drops-the-prefix/)
+
+---
+
+I also take on freelance website migrations, WooCommerce fixes and workflow automation through [Evelx](https://evelx.com/contact).
